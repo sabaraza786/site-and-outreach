@@ -4,7 +4,8 @@ export default function Home() {
   return (
     <main>
       {/* YOUR TURN start home-hero */}
-      <h1>Hello from Saba Raza </h1>
+      <h1>I’m Saba, a Full Stack Developer who builds web applications using the MERN stack, including a Todo Web App</h1>
+      <p>I’m looking for a junior full-stack developer role starting in January 2027.</p>
       {/* YOUR TURN end home-hero */}
       {/* YOUR TURN start project-cards */}
       {null}
