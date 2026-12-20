@@ -9,6 +9,12 @@ export default function Home() {
   <a href="mailto:razasaba86@gmail.com">
     razasaba86@gmail.com
   </a>.</p>
+  <p> I built a personal task manager web app where users can add, edit, delete, and toggle completed tasks on or off.
+</p>
+<p>Relying on memory makes it easy to forget daily tasks, and keeping finished items mixed with active ones clutters the list.
+</p>
+<p>Users no longer have to remember what to do, can hide completed tasks with one click, and keep their list saved in the browser.
+</p>
       {/* YOUR TURN end home-hero */}
       {/* YOUR TURN start project-cards */}
       {null}
