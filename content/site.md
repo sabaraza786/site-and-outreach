@@ -22,4 +22,4 @@ I will write this project up after completing Lab 2. This is the portfolio websi
 
 # The ask
 
-TODO
+Email me at razasaba86@gmail.com about a junior full-stack developer opportunity starting in January 2027.
