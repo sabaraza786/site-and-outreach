@@ -33,7 +33,7 @@
   --focus-width: 3px;
 
   /* Typeface: you set this in part 3 */
-  --font-body: var(--font-literata), Georgia, serif;
+  --font-body: var(--font-lora), Georgia, serif;
   /* YOUR TURN end variables */
 }
 
