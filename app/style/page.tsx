@@ -29,11 +29,12 @@ const decisions: { title: string; choice: string; reason: string; rejected: stri
     reason: "Its accent colour #17604a has a contrast ratio of 6.60:1 against the background, making the main heading easy to distinguish.",
     rejected: "I rejected other palettes because I preferred the Green paper colour combination.",
   },
-  {
+ 
+ {
     title: "A thing only I would have",
-    choice: "My iTask project description.",
-    reason: "It explains how I used localStorage to save tasks in the browser and demonstrates my practical learning experience.",
-    rejected: "I rejected generic project descriptions because I wanted to explain something I actually built.",
+    choice: "My personal experience of fixing the iTask localStorage problem.",
+    reason: "In content/site.md, I wrote: \"Adding a save hook fixed the issue so tasks now stay on the screen permanently.\" This shows a real problem I faced and solved while building my project.",
+    rejected: "I rejected generic developer descriptions because this experience comes from my own coding journey.",
   },
 ];
 
