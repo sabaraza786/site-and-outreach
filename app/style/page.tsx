@@ -9,7 +9,34 @@ const OTHER = ["--measure", "--leading", "--border-width", "--focus-width", "--f
 
 // YOUR TURN start decisions
 // Chapter 2.13. Write your four decisions. Each has a choice, a reason and what you rejected.
-const decisions: { title: string; choice: string; reason: string; rejected: string }[] = [];
+
+const decisions: { title: string; choice: string; reason: string; rejected: string }[] = [
+  {
+    title: "Type",
+    choice: "Lora with regular (400) and bold (700) weights.",
+    reason: "I chose Lora because its serif style provides a comfortable reading experience and clear headings without using multiple typefaces.",
+    rejected: "I rejected using multiple typefaces because one consistent font keeps the design simple.",
+  },
+  {
+    title: "Space",
+    choice: "Seven spacing steps.",
+    reason: "I chose seven spacing steps to keep small gaps inside project details and larger gaps between portfolio sections.",
+    rejected: "I rejected using too few spacing values because they would limit layout flexibility.",
+  },
+  {
+    title: "Colour",
+    choice: "Palette A (Green paper).",
+    reason: "Its accent colour #17604a has a contrast ratio of 6.60:1 against the background, making the main heading easy to distinguish.",
+    rejected: "I rejected other palettes because I preferred the Green paper colour combination.",
+  },
+  {
+    title: "A thing only I would have",
+    choice: "My iTask project description.",
+    reason: "It explains how I used localStorage to save tasks in the browser and demonstrates my practical learning experience.",
+    rejected: "I rejected generic project descriptions because I wanted to explain something I actually built.",
+  },
+];
+
 // YOUR TURN end decisions
 
 export default function StylePage() {
