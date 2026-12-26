@@ -1,7 +1,5 @@
 # Home
 
-# Home
-
 I’m Saba, a developer learning full-stack development with the MERN stack, and I built iTask, a task management app using React.
 I’m looking for a junior full-stack developer role starting in January 2027.
 
@@ -11,10 +9,10 @@ While building my iTask app, all saved tasks disappeared every time I refreshed 
 
 # iTask – Todo Web App
 
-**What.** I built a task manager using React and Vite where users can add, edit, delete, and mark tasks as completed.
-**Why.** People often forget their daily to-dos when they rely only on memory or scattered paper notes.
-**Result.** Tasks are saved in browser localStorage, so they remain available after refreshing the page.
-**Link.** https://github.com/sabaraza786/ToDo_App
+What. I built a task manager using React and Vite where users can add, edit, delete, and mark tasks as completed.
+Why. People often forget their daily to-dos when they rely only on memory or scattered paper notes.
+Result. Tasks are saved in browser localStorage, so they remain available after refreshing the page.
+Link. https://github.com/sabaraza786/ToDo_App
 
 # Portfolio Website
 

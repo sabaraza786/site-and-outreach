@@ -16,3 +16,14 @@
 - What I tried: two or three attempts, including failures, with the command or output
 - What worked and why
 - What I would do differently
+
+## Three Questions
+
+1. Does it carry information the visitor needs?
+   Yes. My Home section tells visitors who I am, my MERN stack background, my iTask project, and the junior full-stack developer role I am looking for.
+
+2. Can I say who it is for and why I chose it?
+   Yes. iTask is for people who want to organize their daily tasks. I chose this project because relying on memory can make people forget tasks, and mixing completed tasks with pending ones can make task management confusing.
+
+3. Does it come from my own content?
+   Yes. It describes my actual iTask project, its features, and my learning experience with React and localStorage.
