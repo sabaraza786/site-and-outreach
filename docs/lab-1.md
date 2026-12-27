@@ -51,3 +51,11 @@
 ### Changes made
 
 I removed the iTask description from the hero because the project card already explains it. This keeps the hero short and avoids repeating information.
+
+## Chapter 3.4 – Verify and reflect
+
+The three questions helped me improve my Home page. I removed the repeated iTask description from the hero because the project card already explains what the app does, why I built it, and its result.
+
+I kept my introduction focused on my MERN stack background and my goal of finding a junior full-stack developer role.
+
+I checked the page at 375px width and ran the design check. The Home page received an accessibility score of 95, and its smallest measure_ch was 32.55, above the required target of 30.
