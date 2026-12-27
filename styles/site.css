@@ -1,5 +1,4 @@
 /* YOUR TURN start home-styles */
-
 * {
   margin: 0;
   padding: 0;
@@ -30,6 +29,7 @@ main {
 }
 
 /* Header */
+/* Header */
 header {
   padding: var(--space-3);
 }
@@ -38,6 +38,11 @@ header a {
   color: var(--ink);
   text-decoration: none;
   margin-right: var(--space-3);
+}
+
+header a:hover {
+  color: var(--accent);
+  text-decoration: underline;
 }
 
 /* Hero */
@@ -94,11 +99,16 @@ main > ul > li a {
   font-size: var(--size-0);
 }
 
-/* YOUR TURN end home-styles */
-
 /* Chapter 3.4. Start with * { margin: 0; padding: 0; } and give every gap back from a variable. */
 /* YOUR TURN end home-styles */
 
 /* YOUR TURN start about-styles */
+.about-text {
+  max-width: var(--measure);
+}
+
+.about-text p + p {
+  margin-top: var(--space-3);
+}
 /* Chapter 3.5. Any new rules for the about page go here. */
 /* YOUR TURN end about-styles */
