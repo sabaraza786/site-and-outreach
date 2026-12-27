@@ -1,10 +1,16 @@
 export const metadata = { title: "About" };
-
+import Image from "next/image";
 export default function About() {
   return (
     <main>
       {/* YOUR TURN start about-body */}
 <h1>About</h1>
+<Image
+  src="/me.jpg"
+  alt="Saba Raza"
+  width={320}
+  height={320}
+/>
 <div className="about-text">
   <p>
     I was building my iTask app when I noticed that saved tasks
