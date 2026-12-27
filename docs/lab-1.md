@@ -27,3 +27,27 @@
 
 3. Does it come from my own content?
    Yes. It describes my actual iTask project, its features, and my learning experience with React and localStorage.
+
+## Three questions (home)
+
+### Hero
+
+1. Does it carry information the visitor needs?
+   Yes. It tells visitors that I am a Full Stack Developer using the MERN stack and looking for a junior developer role.
+2. Can I say who it is for and why I chose it?
+   Yes. It is for recruiters and visitors who want to understand my skills and career goal.
+3. Does it come from my own content?
+   Yes. It uses my own introduction and career goal from content/site.md.
+
+### First project card – iTask
+
+1. Does it carry information the visitor needs?
+   Yes. It explains what iTask does and its main features.
+2. Can I say who it is for and why I chose it?
+   Yes. It is for people who want to organize daily tasks and avoid forgetting them.
+3. Does it come from my own content?
+   Yes. It describes my actual iTask project, its purpose, and its result.
+
+### Changes made
+
+I removed the iTask description from the hero because the project card already explains it. This keeps the hero short and avoids repeating information.
