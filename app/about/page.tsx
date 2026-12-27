@@ -26,6 +26,11 @@ export default function About() {
   <p>
     Now my tasks remain available even after refreshing the page.
   </p>
+  <p>
+  I am looking for a junior full-stack developer role starting in January 2027.
+</p>
+
+<a href="mailto:razasaba86@gmail.com">Email me</a>
 </div>
 {/* YOUR TURN end about-body */}
     </main>
