@@ -44,10 +44,16 @@ export function listPosts(): Post[] {
 
   // YOUR TURN start hide-drafts
   // Chapter 3.7. Drafts are not hidden yet.
+  posts = posts.filter(
+  (post) => !(process.env.NODE_ENV === "production" && post.draft)
+);
   // YOUR TURN end hide-drafts
 
   // YOUR TURN start sort-posts
   // Chapter 3.7. The posts are not sorted yet.
+  posts.sort(
+  (a, b) => new Date(b.date).getTime() - new Date(a.date).getTime()
+);
   // YOUR TURN end sort-posts
 
   return posts;
