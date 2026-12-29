@@ -113,8 +113,8 @@
           ]
         },
         "measure_ch": {
-          "min": 32.55,
-          "max": 32.55
+          "min": 38.11,
+          "max": 38.11
         },
         "spacing_share": 1,
         "contrast_failures": []
@@ -134,54 +134,13 @@
           ]
         },
         "measure_ch": {
-          "min": 53.11,
-          "max": 53.11
+          "min": 58.66,
+          "max": 58.66
         },
         "spacing_share": 1,
         "contrast_failures": []
       },
       "accessibility": 100
-    },
-    "/blog/hello-sample": {
-      "375": {
-        "sizes": [
-          16,
-          32
-        ],
-        "ratio": {
-          "best": 2,
-          "largest_gap": 0,
-          "ratios": [
-            2
-          ]
-        },
-        "measure_ch": {
-          "min": 42.87,
-          "max": 42.87
-        },
-        "spacing_share": 1,
-        "contrast_failures": []
-      },
-      "1280": {
-        "sizes": [
-          16,
-          32
-        ],
-        "ratio": {
-          "best": 2,
-          "largest_gap": 0,
-          "ratios": [
-            2
-          ]
-        },
-        "measure_ch": {
-          "min": 66,
-          "max": 66
-        },
-        "spacing_share": 1,
-        "contrast_failures": []
-      },
-      "accessibility": 95
     },
     "/style": {
       "375": {
@@ -247,6 +206,11 @@
       "accessibility": 100
     }
   },
-  "skipped": [],
+  "skipped": [
+    {
+      "path": "newest article",
+      "reason": "no article yet"
+    }
+  ],
   "accessibility": 95
 }
